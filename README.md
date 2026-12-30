@@ -1,6 +1,8 @@
 # Kdmv Cartoon Studio
 
-**Power by Mr. Nang** · Khmer / English · Latest version: **1.2.16**
+**Power by Mr. Nang** · Khmer / English · Latest version: **1.2.17**
+
+**1.2.17:** Built-in Preview player, optional updates, improved voice ZIP timing and bilingual confirmations. / មើលសាកល្បងក្នុងកម្មវិធី បន្តការងារពេលចុច ពេលក្រោយ កែការនាំចូលសំឡេង និងប្រអប់បញ្ជាក់ពីរភាសា.
 
 **1.2.16:** Fixed visible generation actions at small form sizes. / កែប៊ូតុង Generate និងជួរប៊ូតុងដែលលាក់នៅទំហំ Form តូច។
 
@@ -16,14 +18,14 @@ Create 2D Khmer cartoons, Horror 3D, 30 Motion Studio styles, and complete AI-as
 
 ## Download / ទាញយក
 
-[Latest release](https://github.com/nangdev202/Kdmv-Cartoon-Releases/releases/latest) · [All versions](https://github.com/nangdev202/Kdmv-Cartoon-Releases/releases) · [Release 1.2.16](https://github.com/nangdev202/Kdmv-Cartoon-Releases/releases/tag/v1.2.16)
+[Latest release](https://github.com/nangdev202/Kdmv-Cartoon-Releases/releases/latest) · [All versions](https://github.com/nangdev202/Kdmv-Cartoon-Releases/releases) · [Release 1.2.17](https://github.com/nangdev202/Kdmv-Cartoon-Releases/releases/tag/v1.2.17)
 
 | Platform | Installation package |
 | --- | --- |
-| macOS (Apple silicon) | [DMG](https://github.com/nangdev202/Kdmv-Cartoon-Releases/releases/download/v1.2.16/Kdmv-Cartoon-1.2.16-macOS-arm64.dmg) |
-| Windows x64 | [Setup EXE](https://github.com/nangdev202/Kdmv-Cartoon-Releases/releases/download/v1.2.16/Kdmv-Cartoon-1.2.16-Windows-x64-Setup.exe) |
-| Windows x64 portable | [Portable ZIP](https://github.com/nangdev202/Kdmv-Cartoon-Releases/releases/download/v1.2.16/Kdmv-Cartoon-1.2.16-Windows-x64-Portable.zip) |
-| Integrity verification | [SHA256SUMS.txt](https://github.com/nangdev202/Kdmv-Cartoon-Releases/releases/download/v1.2.16/SHA256SUMS.txt) |
+| macOS (Apple silicon) | [DMG](https://github.com/nangdev202/Kdmv-Cartoon-Releases/releases/download/v1.2.17/Kdmv-Cartoon-1.2.17-macOS-arm64.dmg) |
+| Windows x64 | [Setup EXE](https://github.com/nangdev202/Kdmv-Cartoon-Releases/releases/download/v1.2.17/Kdmv-Cartoon-1.2.17-Windows-x64-Setup.exe) |
+| Windows x64 portable | [Portable ZIP](https://github.com/nangdev202/Kdmv-Cartoon-Releases/releases/download/v1.2.17/Kdmv-Cartoon-1.2.17-Windows-x64-Portable.zip) |
+| Integrity verification | [SHA256SUMS.txt](https://github.com/nangdev202/Kdmv-Cartoon-Releases/releases/download/v1.2.17/SHA256SUMS.txt) |
 
 **Install:** macOS: open DMG, drag Kdmv Cartoon Studio into Applications. Windows: run Setup or extract the Portable ZIP to a folder, then open the launcher. Use the normal OS security checks; Mac notarization and Windows Defender/SmartScreen can require user review. Never disable security tools. Keep your existing project and license data. For video export have a supported Chrome/Edge browser and FFmpeg/FFprobe available. Optional local AI and voices require compatible dependencies and models.
 
@@ -282,11 +284,11 @@ Director៖ Import B1 project, Open Khmer example, Align subtitles to word times
 
 **English**
 
-Quick preview builds a silent preview. After voice generation or import, review the updated preview. Save MP4 is standard video export. In Export Center, select MP4 and leave Fast MP4 checked (default) to use available hardware/browser encoding with compatible fallback; uncheck it for standard encoding. Export Center runs inside the app: select output folder, filename and multiple formats. MP4 (fast/standard), MP3/WAV soundtrack, SRT captions, recording script, story JSON, storyboard HTML, interactive preview HTML, KDMV project, numbered voice ZIP, and combined ZIP are available as appropriate. Wait for 100%; do not click export twice. Output and import folders remember their last selection separately. Install Chrome/Edge and FFmpeg as documented on your OS; MP4 uses the hidden local renderer rather than a visible browser tab.
+Quick preview opens the built-in player without export. After voice generation or import, the voiced preview opens directly. Export Center remains separate. Save MP4 is standard video export. In Export Center, select MP4 and leave Fast MP4 checked (default) to use available hardware/browser encoding with compatible fallback; uncheck it for standard encoding. Export Center runs inside the app: select output folder, filename and multiple formats. MP4 (fast/standard), MP3/WAV soundtrack, SRT captions, recording script, story JSON, storyboard HTML, interactive preview HTML, KDMV project, numbered voice ZIP, and combined ZIP are available as appropriate. Wait for 100%; do not click export twice. Output and import folders remember their last selection separately. Install Chrome/Edge and FFmpeg as documented on your OS; MP4 uses the hidden local renderer rather than a visible browser tab.
 
 **ភាសាខ្មែរ**
 
-Quick preview សម្រាប់គំរូគ្មានសំឡេង។ ក្រោយ Generate ឬនាំចូលសំឡេង សាកមើល Preview ថ្មី។ Save MP4 ជាវិធីធម្មតា។ នៅ Export Center ជ្រើស MP4 ហើយរក្សា Fast MP4 ដែលបានធីកស្រាប់ ដើម្បីប្រើ encoder លឿនបើគាំទ្រ។ ដោះធីកបើចង់ប្រើ encoder ធម្មតា។ Export Center នៅក្នុង app៖ ជ្រើស Folder, ឈ្មោះ និងឯកសារច្រើនប្រភេទ។ MP4 (Fast/Standard), MP3/WAV, SRT, Script, Story JSON, Storyboard HTML, Preview HTML, KDMV project, Voice ZIP និង Combined ZIP តាមស្ថានភាព។ រង់ចាំ 100% កុំចុច Export ស្ទួន។ ថតនាំចេញ និងនាំចូលចាំទីតាំងដាច់ដោយឡែក។ ត្រូវមាន Chrome/Edge និង FFmpeg តាមប្រព័ន្ធ; MP4 ប្រើ local renderer ដោយមិនបង្ហាញ browser។
+Quick preview បើកផ្ទាំងចាក់មើលសាកល្បងក្នុងកម្មវិធីដោយមិនចាំបាច់ Export។ ក្រោយ Generate ឬនាំចូលសំឡេង វាបើក Preview ផ្ទាល់។ Save MP4 ជាវិធីធម្មតា។ នៅ Export Center ជ្រើស MP4 ហើយរក្សា Fast MP4 ដែលបានធីកស្រាប់ ដើម្បីប្រើ encoder លឿនបើគាំទ្រ។ ដោះធីកបើចង់ប្រើ encoder ធម្មតា។ Export Center នៅក្នុង app៖ ជ្រើស Folder, ឈ្មោះ និងឯកសារច្រើនប្រភេទ។ MP4 (Fast/Standard), MP3/WAV, SRT, Script, Story JSON, Storyboard HTML, Preview HTML, KDMV project, Voice ZIP និង Combined ZIP តាមស្ថានភាព។ រង់ចាំ 100% កុំចុច Export ស្ទួន។ ថតនាំចេញ និងនាំចូលចាំទីតាំងដាច់ដោយឡែក។ ត្រូវមាន Chrome/Edge និង FFmpeg តាមប្រព័ន្ធ; MP4 ប្រើ local renderer ដោយមិនបង្ហាញ browser។
 
 ### 19. Save, reopen and recover projects / រក្សាទុក បើក និងស្ដារគម្រោង
 
@@ -318,15 +320,15 @@ First launch on a new machine displays the activation screen. Click Claim 7-day 
 
 បើកដំបូងលើម៉ាស៊ីនថ្មីបង្ហាញផ្ទាំង Activation។ ចុច Claim 7-day Free Trial តែម្តង ឬ Copy Machine ID ផ្ញើទៅម្ចាស់កម្មវិធីស្នើ License។ បិទភ្ជាប់ License Key ឬ Import License File រួចចុច Activate។ Key ត្រឹមត្រូវចងនឹងម៉ាស៊ីននោះតែមួយ; មាន Lifetime ឬកំណត់ចំនួនខែ។ ពេល Trial ឬ Key ផុតកំណត់ នឹងបង្ហាញតែ Activation មិនអាចចូល Editor បាន។ អ្នកដែលមាន License សកម្មអាចចូល Editor ភ្លាម។ ខាងក្រោមបង្ហាញ Lifetime ឬចំនួនថ្ងៃ ម៉ោង នាទី និងវិនាទីនៅសល់ ដោយរាប់ថយក្រោយ។ រក្សា Machine ID និង Key ឯកជន។ License Generator សម្រាប់ម្ចាស់ប៉ុណ្ណោះ មិនត្រូវចែកជាមួយកញ្ចប់អតិថិជនទេ។
 
-### 22. Required updates and loading screen / ការអាប់ដេតដែលត្រូវការ និង Loading
+### 22. Optional updates and loading screen / ការអាប់ដេត និង Loading
 
 **English**
 
-When a newer public release is confirmed, the Update form has no close/minimize/maximize buttons. Select Download & Install Update. The latest installer is selected for your OS, verified by SHA-256, and interrupted downloads can resume. The app saves your work and closes before normal installation and restart when possible. Later saves and exits the application; it does not bypass the required update. If the network is unavailable after an update has been confirmed, reconnect and Retry. If a project or active job needs attention, allow it to finish or correct its invalid fields so the draft can be safely saved. The centered logo Loading screen appears during launch and closes when the editor is ready. What's New explains the currently installed version. Mac signing/notarization and Windows Defender/SmartScreen may require the normal OS trust checks. Do not disable security protections.
+When a newer public release is confirmed, the Update form has no close/minimize/maximize buttons. Select Download & Install Update. The latest installer is selected for your OS, verified by SHA-256, and interrupted downloads can resume. The app saves your work and closes before normal installation and restart when possible. Later dismisses only the notice while keeping your project open, at startup or during editing. Continue offline or install when ready. The app checks every 15 minutes online and waits for active jobs. If a project or active job needs attention, allow it to finish or correct its invalid fields so the draft can be safely saved. The centered logo Loading screen appears during launch and closes when the editor is ready. What's New explains the currently installed version. Mac signing/notarization and Windows Defender/SmartScreen may require the normal OS trust checks. Do not disable security protections.
 
 **ភាសាខ្មែរ**
 
-ពេលរកឃើញកំណែថ្មី Form Update មិនមានប៊ូតុងបិទ បង្រួម ឬពង្រីក។ ចុច Download & Install Update។ កម្មវិធីជ្រើស Installer ចុងក្រោយសម្រាប់ប្រព័ន្ធ ផ្ទៀងផ្ទាត់ SHA-256 និងអាចបន្ត Download បើដាច់។ រក្សាទុកគម្រោង បិទ និងដំឡើង រួចបើកវិញបើប្រព័ន្ធអនុញ្ញាត។ Later រក្សាទុក និងបិទកម្មវិធីទាំងមូល មិនអាចរំលង Update ទេ។ បើអត់ Internet ក្រោយរកឃើញ Update ត្រូវភ្ជាប់វិញ និង Retry។ បើ Job កំពុងដំណើរការ ឬព្រាងមិនត្រឹមត្រូវ ត្រូវបញ្ចប់ ឬកែព្រាងសិនដើម្បីរក្សាទុកដោយសុវត្ថិភាព។ Loading មាន Logo នៅកណ្ដាល ហើយបិទពេល Editor រួច។ What's New បង្ហាញព័ត៌មានកំណែដែលដំឡើង។ ប្រើការផ្ទៀងផ្ទាត់សុវត្ថិភាពប្រព័ន្ធធម្មតា កុំបិទ Defender ឬ Gatekeeper។
+ពេលរកឃើញកំណែថ្មី Form Update មិនមានប៊ូតុងបិទ បង្រួម ឬពង្រីក។ ចុច Download & Install Update។ កម្មវិធីជ្រើស Installer ចុងក្រោយសម្រាប់ប្រព័ន្ធ ផ្ទៀងផ្ទាត់ SHA-256 និងអាចបន្ត Download បើដាច់។ រក្សាទុកគម្រោង បិទ និងដំឡើង រួចបើកវិញបើប្រព័ន្ធអនុញ្ញាត។ Later បិទតែផ្ទាំងជូនដំណឹង និងបន្តការងារធម្មតា។ អាចប្រើ Offline បាន។ កម្មវិធីឆែករាល់ ១៥ នាទី និងរង់ចាំ Job ចប់សិន។ បើ Job កំពុងដំណើរការ ឬព្រាងមិនត្រឹមត្រូវ ត្រូវបញ្ចប់ ឬកែព្រាងសិនដើម្បីរក្សាទុកដោយសុវត្ថិភាព។ Loading មាន Logo នៅកណ្ដាល ហើយបិទពេល Editor រួច។ What's New បង្ហាញព័ត៌មានកំណែដែលដំឡើង។ ប្រើការផ្ទៀងផ្ទាត់សុវត្ថិភាពប្រព័ន្ធធម្មតា កុំបិទ Defender ឬ Gatekeeper។
 
 
 ## Release notes and help
@@ -339,3 +341,9 @@ See [GitHub Releases](https://github.com/nangdev202/Kdmv-Cartoon-Releases/releas
 Choose Story content type and Character / visual style independently in Generate Story, Paste Script AI, Khmer Viral Animation or Generate 3D Story. The ten categories include folktale, comedy, education, moral lesson, what-if, daily life, history/culture, advertising, children's song/chant and horror/mystery. Offline templates match the selected category. In Characters choose a type and style, Generate character, then Apply. Per-character style is used in real preview/export. Viral supports all 20 2D styles; Generate and Produce actions stay above the results, and the bottom actions stay visible. Children's chant produces original spoken lyrics, not automatic singing.
 
 ជ្រើសប្រភេទខ្លឹមសាររឿង និងរចនាបថតួអង្គដាច់ដោយឡែក។ ក្នុង Characters ជ្រើសប្រភេទ និង Style រួច Generate character និង Apply។ រចនាបថតួអង្គអនុវត្តក្នុង Preview និង Export។ Viral មានស្ទីល 2D ទាំង ២០។ ចម្រៀងកុមារបង្កើតអត្ថបទសូត្រដើម មិនមែនច្រៀងស្វ័យប្រវត្តិ។
+
+## Built-in Preview / មើលសាកល្បងក្នុងកម្មវិធី
+
+Quick Preview opens the app-owned playback window; no external browser or video export required. Export Center remains separate for saving video. Windows needs Microsoft Edge WebView2 Runtime. Imported voice status and confirmation dialogs follow the app language.
+
+ចុច មើលសាកល្បង ដើម្បីចាក់វីដេអូក្នុងកម្មវិធីផ្ទាល់។ ប្រើ Export Center ពេលចង់រក្សាទុកវីដេអូ។ ពេលក្រោយ មិនបិទកម្មវិធី។ សំណួរ និងការបញ្ជាក់តាមភាសាដែលបានជ្រើស។
