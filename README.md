@@ -1,6 +1,8 @@
 # Kdmv Cartoon Studio
 
-**Power by Mr. Nang** · Khmer / English · Latest version: **1.2.20**
+**Power by Mr. Nang** · Khmer / English · Latest version: **1.2.21**
+
+**1.2.21:** Larger confirmation questions, local image clone, AI character design and more story AI providers. / អក្សរសំណួរធំ បង្កើតតួអង្គតាមរូបភាព និងជម្រើស AI កាន់តែច្រើន។
 
 **1.2.20:** 57 poses, six editable character examples, Cooking POV, guided 3D and character voice direction. / កាយវិការ ៥៧ តួអង្គគំរូ ៦ និងមុខងារផលិតរឿងថ្មី។
 
@@ -24,14 +26,14 @@ Create 2D Khmer cartoons, Horror 3D, 30 Motion Studio styles, and complete AI-as
 
 ## Download / ទាញយក
 
-[Latest release](https://github.com/nangdev202/Kdmv-Cartoon-Releases/releases/latest) · [All versions](https://github.com/nangdev202/Kdmv-Cartoon-Releases/releases) · [Release 1.2.20](https://github.com/nangdev202/Kdmv-Cartoon-Releases/releases/tag/v1.2.20)
+[Latest release](https://github.com/nangdev202/Kdmv-Cartoon-Releases/releases/latest) · [All versions](https://github.com/nangdev202/Kdmv-Cartoon-Releases/releases) · [Release 1.2.21](https://github.com/nangdev202/Kdmv-Cartoon-Releases/releases/tag/v1.2.21)
 
 | Platform | Installation package |
 | --- | --- |
-| macOS (Apple silicon) | [DMG](https://github.com/nangdev202/Kdmv-Cartoon-Releases/releases/download/v1.2.20/Kdmv-Cartoon-1.2.20-macOS-arm64.dmg) |
-| Windows x64 | [Setup EXE](https://github.com/nangdev202/Kdmv-Cartoon-Releases/releases/download/v1.2.20/Kdmv-Cartoon-1.2.20-Windows-x64-Setup.exe) |
-| Windows x64 portable | [Portable ZIP](https://github.com/nangdev202/Kdmv-Cartoon-Releases/releases/download/v1.2.20/Kdmv-Cartoon-1.2.20-Windows-x64-Portable.zip) |
-| Integrity verification | [SHA256SUMS.txt](https://github.com/nangdev202/Kdmv-Cartoon-Releases/releases/download/v1.2.20/SHA256SUMS.txt) |
+| macOS (Apple silicon) | [DMG](https://github.com/nangdev202/Kdmv-Cartoon-Releases/releases/download/v1.2.21/Kdmv-Cartoon-1.2.21-macOS-arm64.dmg) |
+| Windows x64 | [Setup EXE](https://github.com/nangdev202/Kdmv-Cartoon-Releases/releases/download/v1.2.21/Kdmv-Cartoon-1.2.21-Windows-x64-Setup.exe) |
+| Windows x64 portable | [Portable ZIP](https://github.com/nangdev202/Kdmv-Cartoon-Releases/releases/download/v1.2.21/Kdmv-Cartoon-1.2.21-Windows-x64-Portable.zip) |
+| Integrity verification | [SHA256SUMS.txt](https://github.com/nangdev202/Kdmv-Cartoon-Releases/releases/download/v1.2.21/SHA256SUMS.txt) |
 
 **Install:** macOS: open DMG, drag Kdmv Cartoon Studio into Applications. Windows: run Setup or extract the Portable ZIP to a folder, then open the launcher. Use the normal OS security checks; Mac notarization and Windows Defender/SmartScreen can require user review. Never disable security tools. Keep your existing project and license data. For video export have a supported Chrome/Edge browser and FFmpeg/FFprobe available. Optional local AI and voices require compatible dependencies and models.
 
@@ -427,3 +429,13 @@ Open Characters → Pose reference. Six distinct editable examples are available
 ក្នុង Form តួអង្គ ជ្រើសរូបគំរូខុសគ្នា ៦ ឬជ្រើសកាយវិការ ៥៧ សម្រាប់តួអង្គដែលកំពុងកែ។
 
 Cooking POV Storyboard: lock the look, approve the storyboard and export a local schematic board with an English prompt for manual production. Guided 3D: village environment, lighting, cast locks, review gate and sound effects. Character voice directions support exact dialogue, numbered voice ZIP and joined MP3. Khmer/English interface. Live Gemini access depends on the selected service and quota.
+
+## Image clone and AI character design / បង្កើតតួអង្គតាមរូបភាព និង AI
+
+**Characters → Clone character from image:** choose a local image and select a head or full-body crop. Head mode retains editable animated 2D body and poses, with optional mouth marking. Full body preserves the picture as a moveable sprite, not individual limb animation. Image data is embedded locally in project/preset files.
+
+**Characters → Generate characters with AI:** create one to ten editable designs. Enter Khmer or English idea, choose provider and review the imported cast.
+
+**Story providers:** ChatGPT, Claude, Gemini web, DeepSeek, Qwen, Grok, Copilot, Perplexity and other chat AI use manual Copy Prompt / Open / Paste Reply. The same choices work in Generate Story, Continue Story, Paste Script, 3D Story and Khmer Viral Animation. Automatic Ollama, Local OpenAI-compatible and confirmed Gemini Free Tier remain available. No paid fallback. Availability and free quotas depend on each provider.
+
+ប្រើ Clone តួអង្គតាមរូបភាព ដោយមិនផ្ញើរូបទៅ AI ខាងក្រៅ។ អាចបង្កើតតួអង្គ និងរឿងជាមួយ ChatGPT, Claude ឬ AI ផ្សេងៗ ដោយចម្លង Prompt និងបិទភ្ជាប់ចម្លើយ។ Ollama និង Gemini Free Tier ដែលបានកំណត់អាចប្រើដោយផ្ទាល់។ អក្សរសំណួរក៏មានទំហំធំជាងមុន។
