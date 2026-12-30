@@ -1,6 +1,8 @@
 # Kdmv Cartoon Studio
 
-**Power by Mr. Nang** · Khmer / English · Latest version: **1.2.17**
+**Power by Mr. Nang** · Khmer / English · Latest version: **1.2.18**
+
+**1.2.18:** Distinct character appearances, stable speaker camera, and restore described appearances. / រូបរាងតួអង្គខុសគ្នា កាមេរ៉ាតាមអ្នកនិយាយ និងស្ដាររូបរាងតាមការពិពណ៌នា។
 
 **1.2.17:** Built-in Preview player, optional updates, improved voice ZIP timing and bilingual confirmations. / មើលសាកល្បងក្នុងកម្មវិធី បន្តការងារពេលចុច ពេលក្រោយ កែការនាំចូលសំឡេង និងប្រអប់បញ្ជាក់ពីរភាសា.
 
@@ -18,14 +20,14 @@ Create 2D Khmer cartoons, Horror 3D, 30 Motion Studio styles, and complete AI-as
 
 ## Download / ទាញយក
 
-[Latest release](https://github.com/nangdev202/Kdmv-Cartoon-Releases/releases/latest) · [All versions](https://github.com/nangdev202/Kdmv-Cartoon-Releases/releases) · [Release 1.2.17](https://github.com/nangdev202/Kdmv-Cartoon-Releases/releases/tag/v1.2.17)
+[Latest release](https://github.com/nangdev202/Kdmv-Cartoon-Releases/releases/latest) · [All versions](https://github.com/nangdev202/Kdmv-Cartoon-Releases/releases) · [Release 1.2.18](https://github.com/nangdev202/Kdmv-Cartoon-Releases/releases/tag/v1.2.18)
 
 | Platform | Installation package |
 | --- | --- |
-| macOS (Apple silicon) | [DMG](https://github.com/nangdev202/Kdmv-Cartoon-Releases/releases/download/v1.2.17/Kdmv-Cartoon-1.2.17-macOS-arm64.dmg) |
-| Windows x64 | [Setup EXE](https://github.com/nangdev202/Kdmv-Cartoon-Releases/releases/download/v1.2.17/Kdmv-Cartoon-1.2.17-Windows-x64-Setup.exe) |
-| Windows x64 portable | [Portable ZIP](https://github.com/nangdev202/Kdmv-Cartoon-Releases/releases/download/v1.2.17/Kdmv-Cartoon-1.2.17-Windows-x64-Portable.zip) |
-| Integrity verification | [SHA256SUMS.txt](https://github.com/nangdev202/Kdmv-Cartoon-Releases/releases/download/v1.2.17/SHA256SUMS.txt) |
+| macOS (Apple silicon) | [DMG](https://github.com/nangdev202/Kdmv-Cartoon-Releases/releases/download/v1.2.18/Kdmv-Cartoon-1.2.18-macOS-arm64.dmg) |
+| Windows x64 | [Setup EXE](https://github.com/nangdev202/Kdmv-Cartoon-Releases/releases/download/v1.2.18/Kdmv-Cartoon-1.2.18-Windows-x64-Setup.exe) |
+| Windows x64 portable | [Portable ZIP](https://github.com/nangdev202/Kdmv-Cartoon-Releases/releases/download/v1.2.18/Kdmv-Cartoon-1.2.18-Windows-x64-Portable.zip) |
+| Integrity verification | [SHA256SUMS.txt](https://github.com/nangdev202/Kdmv-Cartoon-Releases/releases/download/v1.2.18/SHA256SUMS.txt) |
 
 **Install:** macOS: open DMG, drag Kdmv Cartoon Studio into Applications. Windows: run Setup or extract the Portable ZIP to a folder, then open the launcher. Use the normal OS security checks; Mac notarization and Windows Defender/SmartScreen can require user review. Never disable security tools. Keep your existing project and license data. For video export have a supported Chrome/Edge browser and FFmpeg/FFprobe available. Optional local AI and voices require compatible dependencies and models.
 
@@ -154,7 +156,7 @@ Choose Characters to name and design consistent actors, clothing and voices. In 
 
 **English**
 
-Characters opens the compact editor: age, gender, skin, hair, face, outfit, colors, height/build, shirt number, animal type and accessories (glasses, hat, ties, scarf, watch and more). The preview uses the actual renderer. Pick a reusable skill preset to add a character; it never replaces your existing cast. Chicken, duck and grasshopper are supported along with other animal designs. For each line select emotion/pose, reaction, focus, camera, prop, sound effect, shake and pause in line options. Embarrassed and disappointed are real drawn expressions. Keep each character name and identity consistent.
+Characters opens the compact editor: age, gender, skin, hair, face, outfit, colors, height/build, shirt number, animal type and accessories (glasses, hat, ties, scarf, watch and more). The preview uses the actual renderer. Restore described appearances repairs previously generated human characters from their original descriptions. Review and Apply, then rebuild Preview. Names, dialogue and voice assignments stay intact. Pick a reusable skill preset to add a character; it never replaces your existing cast. Chicken, duck and grasshopper are supported along with other animal designs. For each line select emotion/pose, reaction, focus, camera, prop, sound effect, shake and pause in line options. Embarrassed and disappointed are real drawn expressions. Keep each character name and identity consistent.
 
 **ភាសាខ្មែរ**
 
@@ -347,3 +349,9 @@ Choose Story content type and Character / visual style independently in Generate
 Quick Preview opens the app-owned playback window; no external browser or video export required. Export Center remains separate for saving video. Windows needs Microsoft Edge WebView2 Runtime. Imported voice status and confirmation dialogs follow the app language.
 
 ចុច មើលសាកល្បង ដើម្បីចាក់វីដេអូក្នុងកម្មវិធីផ្ទាល់។ ប្រើ Export Center ពេលចង់រក្សាទុកវីដេអូ។ ពេលក្រោយ មិនបិទកម្មវិធី។ សំណួរ និងការបញ្ជាក់តាមភាសាដែលបានជ្រើស។
+
+## Restore described appearances / ស្ដាររូបរាងតាមការពិពណ៌នា
+
+AI cast descriptions in Khmer or English now produce distinct visual attributes. Automatic staging retains relative character order, and the camera changes during gaps between speech cues. For a previously generated story: Characters → Restore described appearances → Review and Apply → regenerate Preview. The story and voice assignments remain unchanged.
+
+បើរឿងចាស់មានតួអង្គដូចគ្នា ចូល Characters → ស្ដាររូបរាងតាមការពិពណ៌នា → ពិនិត្យ រួច Apply ហើយបង្កើត Preview ម្តងទៀត។ ការសន្ទនា និងសំឡេងនៅដដែល។ កាមេរ៉ាផ្លាស់ប្ដូរនៅចន្លោះសំឡេង។
