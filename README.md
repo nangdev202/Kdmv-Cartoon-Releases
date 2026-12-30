@@ -37,6 +37,66 @@ Create 2D Khmer cartoons, Horror 3D, 30 Motion Studio styles, and complete AI-as
 
 **Verify downloads:** macOS: `shasum -a 256 <installer-file>`; Windows PowerShell: `Get-FileHash <installer-file> -Algorithm SHA256`. Compare the complete hash to SHA256SUMS.txt. The in-app updater performs its own verification.
 
+## Visual style catalog / បញ្ជីរចនាបថ និងគំរូតួអង្គ
+
+**51 available modes:** 20 cartoon drawing styles (including Stickman), 30 Motion Studio modes, and 1 Horror 3D story studio. Not all motion modes are character renderers; several are charts, maps or graphics.  
+**មានរចនាបថ ៥១៖** 2D ចំនួន ២០ រួមទាំង Stickman, Motion Studio ចំនួន ៣០ និង Horror 3D ចំនួន ១។ Motion ខ្លះជាក្រាហ្វិក គំនូសតាង ឬផែនទី មិនមែនជាតួអង្គផ្ទាល់ទេ។
+
+### 2D cartoon styles / រចនាបថតួអង្គ 2D (20)
+
+Comic, Legend, Painted, Paper, Manga, Anime, Stickman (Stick), Noir, Pastel, Blueprint, Chalk, Clay, Puppet, Neon, Halftone, Origami, Stencil, Quilt, Sticker, Woodcut.
+
+![All 20 actual 2D character styles](docs/style-catalog/01-character-2d-styles.png)
+
+### Motion Studio and Horror 3D / Motion និង 3D (31)
+
+| Category | Available modes |
+| --- | --- |
+| Motion graphics | Kinetic typography; Editorial motion graphics; Minimal steps; Monochrome growth; Lower third / title overlay |
+| Data | Animated infographic; Animated bar chart; Animated graph & counter |
+| Education | Narrated explainer; Sketch / notebook; Space vector explainer; Spatial 3D explainer; 2.5D paper collage; Exploded device |
+| Maps | Schematic animated route; 3D city route; Paper-collage map explainer |
+| Social & ads | Product launch / promotion; Shorts / Reels; Photo B-roll / cutaway; Text message story |
+| Characters | 2D character acting (jointed); 2D portrait / talking avatar; Pixel character animation |
+| 3D & game | Cinematic horizon journey; Retro low-poly story; Voxel building; Retro game scene; Blocky platform adventure; Life simulation |
+| Horror 3D | Horror 3D Studio |
+
+<details>
+<summary>See all 31 Motion/3D examples / មើលរូបគំរូ Motion និង 3D ទាំង ៣១</summary>
+
+![30 motion modes and Horror 3D Studio](docs/style-catalog/02-motion-3d-styles.png)
+
+</details>
+
+### Character catalog / ប្រភេទតួអង្គ
+
+Humans: five age groups × two genders (10 base examples); animals: 14 species. There are 21 editable Skill character presets and 20 example roles across ten story genres. These are sample libraries, not a limit on combinations. Customize hair, clothes, colors, body proportions, and accessories independently.
+
+មនុស្សមានអាយុ ៥ ក្រុម × ២ ភេទ (១០ គំរូ), សត្វ ១៤ ប្រភេទ, Skill ២១ តួ និងតួគំរូតាមប្រភេទរឿង ២០។ អាចកែរូបរាង និងលាយជម្រើសផ្សេងៗបានច្រើនជាងនេះ។
+
+<details>
+<summary>Human and animal types (24) / មនុស្ស និងសត្វ</summary>
+
+![Human and animal types (24)](docs/style-catalog/03-human-and-animal-types.png)
+
+</details>
+
+<details>
+<summary>Skill character presets (21) / តួអង្គ Skill</summary>
+
+![Skill character presets (21)](docs/style-catalog/04-skill-character-presets.png)
+
+</details>
+
+<details>
+<summary>Story role examples (20) / តួអង្គតាមប្រភេទរឿង</summary>
+
+![Story role examples (20)](docs/style-catalog/05-story-role-presets.png)
+
+</details>
+
+*Catalog rendered using Kdmv Cartoon Studio 1.2.19 and its built-in style gallery. Open Compare Styles inside the app to select a style.*
+
 ## Complete bilingual User Guide / របៀបប្រើប្រាស់ពេញលេញ
 
 The same topics are available offline through **User Guide** inside the app. Use its search box or choose Khmer/English.
