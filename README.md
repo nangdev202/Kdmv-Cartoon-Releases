@@ -1,6 +1,8 @@
 # Kdmv Cartoon Studio
 
-**Power by Mr. Nang** · Khmer / English · Latest version: **1.2.19**
+**Power by Mr. Nang** · Khmer / English · Latest version: **1.2.20**
+
+**1.2.20:** 57 poses, six editable character examples, Cooking POV, guided 3D and character voice direction. / កាយវិការ ៥៧ តួអង្គគំរូ ៦ និងមុខងារផលិតរឿងថ្មី។
 
 **1.2.19:** Instant cached Preview, English visual descriptions and diverse generated characters. / បើក Preview ដែលមានស្រាប់ភ្លាមៗ ពិពណ៌នារូបរាងអង់គ្លេស និងតួអង្គខុសគ្នា។
 
@@ -22,14 +24,14 @@ Create 2D Khmer cartoons, Horror 3D, 30 Motion Studio styles, and complete AI-as
 
 ## Download / ទាញយក
 
-[Latest release](https://github.com/nangdev202/Kdmv-Cartoon-Releases/releases/latest) · [All versions](https://github.com/nangdev202/Kdmv-Cartoon-Releases/releases) · [Release 1.2.19](https://github.com/nangdev202/Kdmv-Cartoon-Releases/releases/tag/v1.2.19)
+[Latest release](https://github.com/nangdev202/Kdmv-Cartoon-Releases/releases/latest) · [All versions](https://github.com/nangdev202/Kdmv-Cartoon-Releases/releases) · [Release 1.2.20](https://github.com/nangdev202/Kdmv-Cartoon-Releases/releases/tag/v1.2.20)
 
 | Platform | Installation package |
 | --- | --- |
-| macOS (Apple silicon) | [DMG](https://github.com/nangdev202/Kdmv-Cartoon-Releases/releases/download/v1.2.19/Kdmv-Cartoon-1.2.19-macOS-arm64.dmg) |
-| Windows x64 | [Setup EXE](https://github.com/nangdev202/Kdmv-Cartoon-Releases/releases/download/v1.2.19/Kdmv-Cartoon-1.2.19-Windows-x64-Setup.exe) |
-| Windows x64 portable | [Portable ZIP](https://github.com/nangdev202/Kdmv-Cartoon-Releases/releases/download/v1.2.19/Kdmv-Cartoon-1.2.19-Windows-x64-Portable.zip) |
-| Integrity verification | [SHA256SUMS.txt](https://github.com/nangdev202/Kdmv-Cartoon-Releases/releases/download/v1.2.19/SHA256SUMS.txt) |
+| macOS (Apple silicon) | [DMG](https://github.com/nangdev202/Kdmv-Cartoon-Releases/releases/download/v1.2.20/Kdmv-Cartoon-1.2.20-macOS-arm64.dmg) |
+| Windows x64 | [Setup EXE](https://github.com/nangdev202/Kdmv-Cartoon-Releases/releases/download/v1.2.20/Kdmv-Cartoon-1.2.20-Windows-x64-Setup.exe) |
+| Windows x64 portable | [Portable ZIP](https://github.com/nangdev202/Kdmv-Cartoon-Releases/releases/download/v1.2.20/Kdmv-Cartoon-1.2.20-Windows-x64-Portable.zip) |
+| Integrity verification | [SHA256SUMS.txt](https://github.com/nangdev202/Kdmv-Cartoon-Releases/releases/download/v1.2.20/SHA256SUMS.txt) |
 
 **Install:** macOS: open DMG, drag Kdmv Cartoon Studio into Applications. Windows: run Setup or extract the Portable ZIP to a folder, then open the launcher. Use the normal OS security checks; Mac notarization and Windows Defender/SmartScreen can require user review. Never disable security tools. Keep your existing project and license data. For video export have a supported Chrome/Edge browser and FFmpeg/FFprobe available. Optional local AI and voices require compatible dependencies and models.
 
@@ -415,3 +417,13 @@ AI cast descriptions in Khmer or English now produce distinct visual attributes.
 An unchanged story reopens the validated local preview without rebuilding, preferring voiced playback. Visual-only changes reuse matching complete voice clips; changed dialogue or voice assignment does not reuse stale audio. New AI cast descriptions use English for clear visual attributes, while Khmer dialogue and the user's interface language remain. Repeated Generate Character actions vary actual drawing parameters.
 
 ចុច Preview លើកទីពីរ បើរឿងនៅដដែល នឹងបើកលទ្ធផលដែលមានស្រាប់ភ្លាមៗ។ បើកែតែរូបរាង នឹងប្រើសំឡេងចាស់ដែលត្រឹមត្រូវ។ ពិពណ៌នាតួអង្គជាអង់គ្លេស ចំណែកការសន្ទនា និង Interface តាមភាសាដែលបានជ្រើស។
+
+## 57 character poses / កាយវិការតួអង្គ ៥៧
+
+Open Characters → Pose reference. Six distinct editable examples are available alongside the 57 pose thumbnails. Choose a character, preview poses, set a default and Apply. The following is an actual render from the app.
+
+![57 character poses using six different characters](docs/pose-catalog-1220.png)
+
+ក្នុង Form តួអង្គ ជ្រើសរូបគំរូខុសគ្នា ៦ ឬជ្រើសកាយវិការ ៥៧ សម្រាប់តួអង្គដែលកំពុងកែ។
+
+Cooking POV Storyboard: lock the look, approve the storyboard and export a local schematic board with an English prompt for manual production. Guided 3D: village environment, lighting, cast locks, review gate and sound effects. Character voice directions support exact dialogue, numbered voice ZIP and joined MP3. Khmer/English interface. Live Gemini access depends on the selected service and quota.
