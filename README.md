@@ -61,12 +61,10 @@ Comic, Legend, Painted, Paper, Manga, Anime, Stickman (Stick), Noir, Pastel, Blu
 | 3D & game | Cinematic horizon journey; Retro low-poly story; Voxel building; Retro game scene; Blocky platform adventure; Life simulation |
 | Horror 3D | Horror 3D Studio |
 
-<details>
-<summary>See all 31 Motion/3D examples / មើលរូបគំរូ Motion និង 3D ទាំង ៣១</summary>
+#### See all 31 Motion/3D examples / មើលរូបគំរូ Motion និង 3D ទាំង ៣១
 
 ![30 motion modes and Horror 3D Studio](docs/style-catalog/02-motion-3d-styles.png)
 
-</details>
 
 ### Character catalog / ប្រភេទតួអង្គ
 
@@ -74,26 +72,20 @@ Humans: five age groups × two genders (10 base examples); animals: 14 species. 
 
 មនុស្សមានអាយុ ៥ ក្រុម × ២ ភេទ (១០ គំរូ), សត្វ ១៤ ប្រភេទ, Skill ២១ តួ និងតួគំរូតាមប្រភេទរឿង ២០។ អាចកែរូបរាង និងលាយជម្រើសផ្សេងៗបានច្រើនជាងនេះ។
 
-<details>
-<summary>Human and animal types (24) / មនុស្ស និងសត្វ</summary>
+#### Human and animal types (24) / មនុស្ស និងសត្វ
 
 ![Human and animal types (24)](docs/style-catalog/03-human-and-animal-types.png)
 
-</details>
 
-<details>
-<summary>Skill character presets (21) / តួអង្គ Skill</summary>
+#### Skill character presets (21) / តួអង្គ Skill
 
 ![Skill character presets (21)](docs/style-catalog/04-skill-character-presets.png)
 
-</details>
 
-<details>
-<summary>Story role examples (20) / តួអង្គតាមប្រភេទរឿង</summary>
+#### Story role examples (20) / តួអង្គតាមប្រភេទរឿង
 
 ![Story role examples (20)](docs/style-catalog/05-story-role-presets.png)
 
-</details>
 
 *Catalog rendered using Kdmv Cartoon Studio 1.2.19 and its built-in style gallery. Open Compare Styles inside the app to select a style.*
 
