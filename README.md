@@ -1,6 +1,8 @@
 # Kdmv Cartoon Studio
 
-**Power by Mr. Nang** · Khmer / English · Latest version: **1.2.18**
+**Power by Mr. Nang** · Khmer / English · Latest version: **1.2.19**
+
+**1.2.19:** Instant cached Preview, English visual descriptions and diverse generated characters. / បើក Preview ដែលមានស្រាប់ភ្លាមៗ ពិពណ៌នារូបរាងអង់គ្លេស និងតួអង្គខុសគ្នា។
 
 **1.2.18:** Distinct character appearances, stable speaker camera, and restore described appearances. / រូបរាងតួអង្គខុសគ្នា កាមេរ៉ាតាមអ្នកនិយាយ និងស្ដាររូបរាងតាមការពិពណ៌នា។
 
@@ -20,14 +22,14 @@ Create 2D Khmer cartoons, Horror 3D, 30 Motion Studio styles, and complete AI-as
 
 ## Download / ទាញយក
 
-[Latest release](https://github.com/nangdev202/Kdmv-Cartoon-Releases/releases/latest) · [All versions](https://github.com/nangdev202/Kdmv-Cartoon-Releases/releases) · [Release 1.2.18](https://github.com/nangdev202/Kdmv-Cartoon-Releases/releases/tag/v1.2.18)
+[Latest release](https://github.com/nangdev202/Kdmv-Cartoon-Releases/releases/latest) · [All versions](https://github.com/nangdev202/Kdmv-Cartoon-Releases/releases) · [Release 1.2.19](https://github.com/nangdev202/Kdmv-Cartoon-Releases/releases/tag/v1.2.19)
 
 | Platform | Installation package |
 | --- | --- |
-| macOS (Apple silicon) | [DMG](https://github.com/nangdev202/Kdmv-Cartoon-Releases/releases/download/v1.2.18/Kdmv-Cartoon-1.2.18-macOS-arm64.dmg) |
-| Windows x64 | [Setup EXE](https://github.com/nangdev202/Kdmv-Cartoon-Releases/releases/download/v1.2.18/Kdmv-Cartoon-1.2.18-Windows-x64-Setup.exe) |
-| Windows x64 portable | [Portable ZIP](https://github.com/nangdev202/Kdmv-Cartoon-Releases/releases/download/v1.2.18/Kdmv-Cartoon-1.2.18-Windows-x64-Portable.zip) |
-| Integrity verification | [SHA256SUMS.txt](https://github.com/nangdev202/Kdmv-Cartoon-Releases/releases/download/v1.2.18/SHA256SUMS.txt) |
+| macOS (Apple silicon) | [DMG](https://github.com/nangdev202/Kdmv-Cartoon-Releases/releases/download/v1.2.19/Kdmv-Cartoon-1.2.19-macOS-arm64.dmg) |
+| Windows x64 | [Setup EXE](https://github.com/nangdev202/Kdmv-Cartoon-Releases/releases/download/v1.2.19/Kdmv-Cartoon-1.2.19-Windows-x64-Setup.exe) |
+| Windows x64 portable | [Portable ZIP](https://github.com/nangdev202/Kdmv-Cartoon-Releases/releases/download/v1.2.19/Kdmv-Cartoon-1.2.19-Windows-x64-Portable.zip) |
+| Integrity verification | [SHA256SUMS.txt](https://github.com/nangdev202/Kdmv-Cartoon-Releases/releases/download/v1.2.19/SHA256SUMS.txt) |
 
 **Install:** macOS: open DMG, drag Kdmv Cartoon Studio into Applications. Windows: run Setup or extract the Portable ZIP to a folder, then open the launcher. Use the normal OS security checks; Mac notarization and Windows Defender/SmartScreen can require user review. Never disable security tools. Keep your existing project and license data. For video export have a supported Chrome/Edge browser and FFmpeg/FFprobe available. Optional local AI and voices require compatible dependencies and models.
 
@@ -346,7 +348,7 @@ Choose Story content type and Character / visual style independently in Generate
 
 ## Built-in Preview / មើលសាកល្បងក្នុងកម្មវិធី
 
-Quick Preview opens the app-owned playback window; no external browser or video export required. Export Center remains separate for saving video. Windows needs Microsoft Edge WebView2 Runtime. Imported voice status and confirmation dialogs follow the app language.
+Quick Preview reopens the already-generated matching preview instantly in the app-owned playback window; no external browser or video export required. Export Center remains separate for saving video. Windows needs Microsoft Edge WebView2 Runtime. Imported voice status and confirmation dialogs follow the app language.
 
 ចុច មើលសាកល្បង ដើម្បីចាក់វីដេអូក្នុងកម្មវិធីផ្ទាល់។ ប្រើ Export Center ពេលចង់រក្សាទុកវីដេអូ។ ពេលក្រោយ មិនបិទកម្មវិធី។ សំណួរ និងការបញ្ជាក់តាមភាសាដែលបានជ្រើស។
 
@@ -355,3 +357,9 @@ Quick Preview opens the app-owned playback window; no external browser or video 
 AI cast descriptions in Khmer or English now produce distinct visual attributes. Automatic staging retains relative character order, and the camera changes during gaps between speech cues. For a previously generated story: Characters → Restore described appearances → Review and Apply → regenerate Preview. The story and voice assignments remain unchanged.
 
 បើរឿងចាស់មានតួអង្គដូចគ្នា ចូល Characters → ស្ដាររូបរាងតាមការពិពណ៌នា → ពិនិត្យ រួច Apply ហើយបង្កើត Preview ម្តងទៀត។ ការសន្ទនា និងសំឡេងនៅដដែល។ កាមេរ៉ាផ្លាស់ប្ដូរនៅចន្លោះសំឡេង។
+
+## Instant cached Preview / បើក Preview ដែលមានស្រាប់
+
+An unchanged story reopens the validated local preview without rebuilding, preferring voiced playback. Visual-only changes reuse matching complete voice clips; changed dialogue or voice assignment does not reuse stale audio. New AI cast descriptions use English for clear visual attributes, while Khmer dialogue and the user's interface language remain. Repeated Generate Character actions vary actual drawing parameters.
+
+ចុច Preview លើកទីពីរ បើរឿងនៅដដែល នឹងបើកលទ្ធផលដែលមានស្រាប់ភ្លាមៗ។ បើកែតែរូបរាង នឹងប្រើសំឡេងចាស់ដែលត្រឹមត្រូវ។ ពិពណ៌នាតួអង្គជាអង់គ្លេស ចំណែកការសន្ទនា និង Interface តាមភាសាដែលបានជ្រើស។
