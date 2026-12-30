@@ -1,6 +1,8 @@
 # Kdmv Cartoon Studio
 
-**Power by Mr. Nang** · Khmer / English · Latest version: **1.2.14**
+**Power by Mr. Nang** · Khmer / English · Latest version: **1.2.15**
+
+**1.2.15:** Ten story content categories, editable genre-based characters and individual visual styles. / ប្រភេទខ្លឹមសារទាំង ១០ និងរចនាបថតួអង្គដាច់ដោយឡែក។
 
 **1.2.14:** Visible inline AI script confirmation and Gemini story model selection using Settings. / កែផ្ទាំង Confirm ខ្មៅ និងបន្ថែមជម្រើស Gemini Story Model។
 
@@ -12,14 +14,14 @@ Create 2D Khmer cartoons, Horror 3D, 30 Motion Studio styles, and complete AI-as
 
 ## Download / ទាញយក
 
-[Latest release](https://github.com/nangdev202/Kdmv-Cartoon-Releases/releases/latest) · [All versions](https://github.com/nangdev202/Kdmv-Cartoon-Releases/releases) · [Release 1.2.14](https://github.com/nangdev202/Kdmv-Cartoon-Releases/releases/tag/v1.2.14)
+[Latest release](https://github.com/nangdev202/Kdmv-Cartoon-Releases/releases/latest) · [All versions](https://github.com/nangdev202/Kdmv-Cartoon-Releases/releases) · [Release 1.2.15](https://github.com/nangdev202/Kdmv-Cartoon-Releases/releases/tag/v1.2.15)
 
 | Platform | Installation package |
 | --- | --- |
-| macOS (Apple silicon) | [DMG](https://github.com/nangdev202/Kdmv-Cartoon-Releases/releases/download/v1.2.14/Kdmv-Cartoon-1.2.14-macOS-arm64.dmg) |
-| Windows x64 | [Setup EXE](https://github.com/nangdev202/Kdmv-Cartoon-Releases/releases/download/v1.2.14/Kdmv-Cartoon-1.2.14-Windows-x64-Setup.exe) |
-| Windows x64 portable | [Portable ZIP](https://github.com/nangdev202/Kdmv-Cartoon-Releases/releases/download/v1.2.14/Kdmv-Cartoon-1.2.14-Windows-x64-Portable.zip) |
-| Integrity verification | [SHA256SUMS.txt](https://github.com/nangdev202/Kdmv-Cartoon-Releases/releases/download/v1.2.14/SHA256SUMS.txt) |
+| macOS (Apple silicon) | [DMG](https://github.com/nangdev202/Kdmv-Cartoon-Releases/releases/download/v1.2.15/Kdmv-Cartoon-1.2.15-macOS-arm64.dmg) |
+| Windows x64 | [Setup EXE](https://github.com/nangdev202/Kdmv-Cartoon-Releases/releases/download/v1.2.15/Kdmv-Cartoon-1.2.15-Windows-x64-Setup.exe) |
+| Windows x64 portable | [Portable ZIP](https://github.com/nangdev202/Kdmv-Cartoon-Releases/releases/download/v1.2.15/Kdmv-Cartoon-1.2.15-Windows-x64-Portable.zip) |
+| Integrity verification | [SHA256SUMS.txt](https://github.com/nangdev202/Kdmv-Cartoon-Releases/releases/download/v1.2.15/SHA256SUMS.txt) |
 
 **Install:** macOS: open DMG, drag Kdmv Cartoon Studio into Applications. Windows: run Setup or extract the Portable ZIP to a folder, then open the launcher. Use the normal OS security checks; Mac notarization and Windows Defender/SmartScreen can require user review. Never disable security tools. Keep your existing project and license data. For video export have a supported Chrome/Edge browser and FFmpeg/FFprobe available. Optional local AI and voices require compatible dependencies and models.
 
@@ -328,3 +330,10 @@ When a newer public release is confirmed, the Update form has no close/minimize/
 ## Release notes and help
 
 See [GitHub Releases](https://github.com/nangdev202/Kdmv-Cartoon-Releases/releases), What's New inside the app, and the offline User Guide. Report reproducible issues through [Issues](https://github.com/nangdev202/Kdmv-Cartoon-Releases/issues) without uploading license keys, Machine IDs, API keys, user recordings, or private projects.
+
+
+## Story content types and character looks / ប្រភេទខ្លឹមសាររឿង និងរចនាបថតួអង្គ
+
+Choose Story content type and Character / visual style independently in Generate Story, Paste Script AI, Khmer Viral Animation or Generate 3D Story. The ten categories include folktale, comedy, education, moral lesson, what-if, daily life, history/culture, advertising, children's song/chant and horror/mystery. Offline templates match the selected category. In Characters choose a type and style, Generate character, then Apply. Per-character style is used in real preview/export. Viral supports all 20 2D styles. Children's chant produces original spoken lyrics, not automatic singing.
+
+ជ្រើសប្រភេទខ្លឹមសាររឿង និងរចនាបថតួអង្គដាច់ដោយឡែក។ ក្នុង Characters ជ្រើសប្រភេទ និង Style រួច Generate character និង Apply។ រចនាបថតួអង្គអនុវត្តក្នុង Preview និង Export។ Viral មានស្ទីល 2D ទាំង ២០។ ចម្រៀងកុមារបង្កើតអត្ថបទសូត្រដើម មិនមែនច្រៀងស្វ័យប្រវត្តិ។
