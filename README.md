@@ -1,6 +1,8 @@
 # Kdmv Cartoon Studio
 
-**Power by Mr. Nang** · Khmer / English · Latest version: **1.2.13**
+**Power by Mr. Nang** · Khmer / English · Latest version: **1.2.14**
+
+**1.2.14:** Visible inline AI script confirmation and Gemini story model selection using Settings. / កែផ្ទាំង Confirm ខ្មៅ និងបន្ថែមជម្រើស Gemini Story Model។
 
 **1.2.13:** Fixed Paste Script → Generate with AI for Gemini, Ollama and local OpenAI-compatible AI. / កែ Error ក្នុង Paste Script → Generate with AI។
 
@@ -10,14 +12,14 @@ Create 2D Khmer cartoons, Horror 3D, 30 Motion Studio styles, and complete AI-as
 
 ## Download / ទាញយក
 
-[Latest release](https://github.com/nangdev202/Kdmv-Cartoon-Releases/releases/latest) · [All versions](https://github.com/nangdev202/Kdmv-Cartoon-Releases/releases) · [Release 1.2.13](https://github.com/nangdev202/Kdmv-Cartoon-Releases/releases/tag/v1.2.13)
+[Latest release](https://github.com/nangdev202/Kdmv-Cartoon-Releases/releases/latest) · [All versions](https://github.com/nangdev202/Kdmv-Cartoon-Releases/releases) · [Release 1.2.14](https://github.com/nangdev202/Kdmv-Cartoon-Releases/releases/tag/v1.2.14)
 
 | Platform | Installation package |
 | --- | --- |
-| macOS (Apple silicon) | [DMG](https://github.com/nangdev202/Kdmv-Cartoon-Releases/releases/download/v1.2.13/Kdmv-Cartoon-1.2.13-macOS-arm64.dmg) |
-| Windows x64 | [Setup EXE](https://github.com/nangdev202/Kdmv-Cartoon-Releases/releases/download/v1.2.13/Kdmv-Cartoon-1.2.13-Windows-x64-Setup.exe) |
-| Windows x64 portable | [Portable ZIP](https://github.com/nangdev202/Kdmv-Cartoon-Releases/releases/download/v1.2.13/Kdmv-Cartoon-1.2.13-Windows-x64-Portable.zip) |
-| Integrity verification | [SHA256SUMS.txt](https://github.com/nangdev202/Kdmv-Cartoon-Releases/releases/download/v1.2.13/SHA256SUMS.txt) |
+| macOS (Apple silicon) | [DMG](https://github.com/nangdev202/Kdmv-Cartoon-Releases/releases/download/v1.2.14/Kdmv-Cartoon-1.2.14-macOS-arm64.dmg) |
+| Windows x64 | [Setup EXE](https://github.com/nangdev202/Kdmv-Cartoon-Releases/releases/download/v1.2.14/Kdmv-Cartoon-1.2.14-Windows-x64-Setup.exe) |
+| Windows x64 portable | [Portable ZIP](https://github.com/nangdev202/Kdmv-Cartoon-Releases/releases/download/v1.2.14/Kdmv-Cartoon-1.2.14-Windows-x64-Portable.zip) |
+| Integrity verification | [SHA256SUMS.txt](https://github.com/nangdev202/Kdmv-Cartoon-Releases/releases/download/v1.2.14/SHA256SUMS.txt) |
 
 **Install:** macOS: open DMG, drag Kdmv Cartoon Studio into Applications. Windows: run Setup or extract the Portable ZIP to a folder, then open the launcher. Use the normal OS security checks; Mac notarization and Windows Defender/SmartScreen can require user review. Never disable security tools. Keep your existing project and license data. For video export have a supported Chrome/Edge browser and FFmpeg/FFprobe available. Optional local AI and voices require compatible dependencies and models.
 
